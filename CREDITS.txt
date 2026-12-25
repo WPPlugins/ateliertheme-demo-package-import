@@ -1,0 +1,10 @@
+AtelierTheme Demo Package Import
+
+This plugin's original PHP, JavaScript, CSS and inline SVG markup are supplied
+under GPL-2.0-or-later; see LICENSE and source headers. WordPress, WooCommerce
+and their JavaScript APIs are runtime dependencies and are not bundled here.
+Their own copyright notices/licenses remain applicable to their distributions.
+No third-party font binaries, stock photographs or icon-font packages are included.
+
+The complete WordPress GPL wrapper previously distributed in LICENSE is preserved
+verbatim in WORDPRESS-NOTICE.txt, without implying WordPress endorsement.
